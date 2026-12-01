@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --surface-page: #ffffff;
+  --surface-sage: #f3f6f4;
+  --surface-card: #ffffff;
+  --surface-dark: #1d2624;
+  --surface-dark-elevated: #273330;
+  --ink-primary: #161d1b;
+  --ink-secondary: #4c5955;
+  --ink-muted: #6c7a76;
+  --border-subtle: #e2e8e4;
+  --accent-forest: #244a40;
+  --accent-mint: #cde0d8;
+  --whatsapp: #1fa855;
+}
+
+@theme inline {
+  --color-background: var(--surface-page);
+  --color-foreground: var(--ink-primary);
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface-page);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Subtle halftone studio wave grid used in hero & footer */
+.bg-studio-grid {
+  background-color: #f3f6f4;
+  background-image:
+    radial-gradient(circle at 82% 28%, rgba(36, 74, 64, 0.06) 0%, transparent 52%),
+    radial-gradient(rgba(30, 39, 37, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 22px 22px;
+}
+
+.bg-footer-contours {
+  background-color: #1d2624;
+  background-image:
+    radial-gradient(circle at 14% 78%, rgba(205, 224, 216, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 85% 20%, rgba(205, 224, 216, 0.06) 0%, transparent 40%);
+}
